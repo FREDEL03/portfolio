@@ -55,7 +55,12 @@
   transform: scale(0.92);
 }
 
+.navbar :focus-visible {
+  outline-color: var(--accent-ink);
+}
+
 .theme-toggle i {
+  display: inline-block;
   animation: icon-turn 0.4s ease-out;
 }
 
@@ -77,5 +82,9 @@
     width: 100%;
     overflow-x: auto;
     padding-bottom: 0.2rem;
+  }
+
+  .navbar-links a {
+    padding-inline: 0.45rem;
   }
 }

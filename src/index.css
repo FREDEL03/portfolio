@@ -282,11 +282,12 @@ main a:not(.btn):hover {
     scroll-behavior: auto;
   }
 
-  /* Entrance and scroll-driven motion off. The slow decorative loops
-     (ticker, spinning stamp) keep running. */
+  /* Entrance, scroll-driven and looping motion off */
   .hero-text > *,
   .hero-photo img,
   .scroll-progress,
+  .ticker-track,
+  .hero-badge,
   .about > *,
   .skills > div,
   .project,

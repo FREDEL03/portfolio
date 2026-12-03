@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./Contact.css";
 
-const EMAIL = "aducalremegio03@gmail.com";
+import { EMAIL, GITHUB, LINKEDIN } from "../links";
 
 export default function Contact() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
@@ -12,8 +12,9 @@ export default function Contact() {
     setStatus("sending");
     try {
       // FormSubmit: no backend needed
-      const res = await fetch(`https://formsubmit.co/${EMAIL}`, {
+      const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
         method: "POST",
+        headers: { Accept: "application/json" },
         body: new FormData(form),
       });
       if (!res.ok) throw new Error(`FormSubmit responded ${res.status}`);
@@ -62,14 +63,14 @@ export default function Contact() {
 
         <p className="contact-links">
           <a
-            href="https://github.com/MARKYYY03"
+            href={GITHUB}
             target="_blank"
             rel="noopener noreferrer"
           >
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/mark-aducal-9b952025b/"
+            href={LINKEDIN}
             target="_blank"
             rel="noopener noreferrer"
           >

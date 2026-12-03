@@ -10,7 +10,7 @@ const links = [
 ];
 
 export default function Navbar() {
-  // main.jsx sets data-theme from localStorage before render
+  // the inline script in index.html sets data-theme before render
   const [isDark, setIsDark] = useState(
     () => document.documentElement.getAttribute("data-theme") !== "light",
   );
@@ -18,7 +18,11 @@ export default function Navbar() {
   const toggleTheme = () => {
     const next = isDark ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("theme", next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      // storage blocked: theme just won't persist
+    }
     setIsDark(!isDark);
   };
 
@@ -41,7 +45,9 @@ export default function Navbar() {
         onClick={toggleTheme}
         aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
       >
-        <i key={isDark ? "moon" : "sun"} className={`fa-solid fa-${isDark ? "moon" : "sun"}`}></i>
+        <i key={isDark ? "moon" : "sun"} aria-hidden="true">
+          {isDark ? "☾" : "☀"}
+        </i>
       </button>
     </nav>
   );

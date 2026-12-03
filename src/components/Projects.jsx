@@ -73,7 +73,6 @@ export default function Projects() {
       <div className="projects">
         {projects.map((p) => (
           <article key={p.title} className="project">
-            {/* Screenshot is optional: drop a file in public/projects/ */}
             <button
               type="button"
               className="project-shot"
@@ -83,7 +82,9 @@ export default function Projects() {
               <img
                 src={p.image}
                 alt={`${p.title} screenshot`}
-                onError={(e) => e.currentTarget.parentElement.remove()}
+                width="1280"
+                height="800"
+                loading="lazy"
               />
             </button>
 
@@ -120,6 +121,7 @@ export default function Projects() {
       <dialog
         ref={dialog}
         className="lightbox"
+        aria-label="Project screenshot"
         onClick={() => dialog.current.close()}
       >
         <button type="button" className="lightbox-close" aria-label="Close">

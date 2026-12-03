@@ -13,14 +13,14 @@
 - `npm run lint` - Run ESLint
 
 ## Important Notes
-- Theme system uses localStorage persistence (dark default)
+- Theme system uses localStorage persistence (follows OS preference until the user toggles)
 - Contact form uses FormSubmit service (no backend required)
-- FontAwesome 6.4.0 loaded via CDN in index.html
+- Icons are plain text glyphs (no icon library); theme is set by an inline script in index.html
 - Components follow CSS module pattern (Component.jsx + Component.css)
 - No environment variables required - fully client-side
 - Project screenshots live in `public/projects/`
 
 ## Deployment
 - Builds to `dist/` directory
-- Vercel configuration in `vercel.json`
+- Vercel auto-detects Vite, no config file needed
 - Static site - no server required

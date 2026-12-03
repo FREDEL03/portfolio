@@ -22,6 +22,7 @@
 .project-shot img {
   display: block;
   width: 100%;
+  height: auto; /* the height attribute on the img would otherwise force 800px */
   aspect-ratio: 16 / 10; /* matches the 1280x800 screenshots, so nothing is cropped */
   object-fit: contain;
   border: 3px solid var(--line);
@@ -38,6 +39,10 @@
 }
 
 /* Lock page scroll while the lightbox is open */
+html {
+  scrollbar-gutter: stable;
+}
+
 html:has(.lightbox[open]) {
   overflow: hidden;
 }

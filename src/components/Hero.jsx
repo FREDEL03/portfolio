@@ -1,4 +1,5 @@
 import "./Hero.css";
+import { EMAIL, GITHUB, LINKEDIN } from "../links";
 import profileImage from "../assets/photo-removebg-preview.png";
 
 const stack = [
@@ -32,16 +33,16 @@ export default function Hero() {
             <a href="#projects" className="btn">
               See the projects
             </a>
-            <a href="mailto:aducalremegio03@gmail.com">Email me</a>
+            <a href={`mailto:${EMAIL}`}>Email me</a>
             <a
-              href="https://github.com/MARKYYY03"
+              href={GITHUB}
               target="_blank"
               rel="noopener noreferrer"
             >
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/mark-aducal-9b952025b/"
+              href={LINKEDIN}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -86,7 +87,7 @@ export default function Hero() {
               {stack.map((name) => (
                 <span key={name}>
                   {name}
-                  <i className="fa-solid fa-star-of-life"></i>
+                  <i>✱</i>
                 </span>
               ))}
             </span>
