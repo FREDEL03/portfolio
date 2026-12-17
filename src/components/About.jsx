@@ -31,9 +31,8 @@ export default function About() {
             backend with Laravel and Blade.
           </p>
           <p>
-            My capstone was built in Angular, so I'm comfortable on the
-            frontend too. What I enjoy most is designing a system that solves a
-            real problem for the people who use it.
+            I'm comfortable on the frontend too. What I enjoy most is designing
+            a system that solves a real problem for the people who use it.
           </p>
         </div>
 

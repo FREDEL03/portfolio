@@ -13,12 +13,14 @@ const projects = [
     ],
     tech: "Google Gemini 2.5 Flash",
     liveUrl: "https://ai-ticket-to-pr.vercel.app/",
+    video: "/projects/ai-ticket-to-pr-promo.mp4",
   },
   {
     title: "DocuChat AI",
     image: "/projects/docuchat-ai.png",
     desc: "A document intelligence chatbot: a web app for asking questions about your documents.",
     liveUrl: "https://ai-document-chatbot-brown.vercel.app/",
+    video: "/projects/docuchat-promo.mp4",
   },
 ];
 
@@ -71,6 +73,11 @@ export default function Projects() {
               <a href={p.liveUrl} target="_blank" rel="noopener noreferrer">
                 Visit the site
               </a>
+              {p.video && (
+                <a href={p.video} target="_blank" rel="noopener noreferrer">
+                  Watch the promo
+                </a>
+              )}
               {p.githubUrl && (
                 <a href={p.githubUrl} target="_blank" rel="noopener noreferrer">
                   Source on GitHub
