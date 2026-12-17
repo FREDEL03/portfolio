@@ -1,7 +1,7 @@
 import "./Skills.css";
 
 const groups = [
-  ["Frontend", "HTML and CSS, JavaScript, Angular, React"],
+  ["Frontend", "HTML and CSS, JavaScript, React"],
   ["Backend", "PHP, Laravel, REST APIs, Node.js"],
   ["Database", "MySQL, database design, query optimization, Supabase"],
   ["Tools", "Git and GitHub, Figma, testing, Tailwind CSS (still learning)"],

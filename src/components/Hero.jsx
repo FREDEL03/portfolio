@@ -7,7 +7,6 @@ const stack = [
   "PHP",
   "MySQL",
   "Blade",
-  "Angular",
   "React",
   "JavaScript",
   "Supabase",
