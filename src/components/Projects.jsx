@@ -3,36 +3,6 @@ import "./Projects.css";
 
 const projects = [
   {
-    title: "LeydiBoss",
-    image: "/projects/leydiboss.png",
-    desc: "My capstone: an online store and business management system for LeydiBoss Online. Customers browse and check out; the owner tracks inventory, orders, and sales.",
-    features: [
-      "Product catalog with category filtering",
-      "Shopping cart and order management",
-      "Admin dashboard for inventory and sales tracking",
-      "User accounts and profiles",
-      "Works on mobile and desktop",
-    ],
-    tech: "Angular, PHP, MySQL",
-    liveUrl: "https://leydiboss.online",
-    githubUrl: "https://github.com/MARKADUCAL/capstone",
-  },
-  {
-    title: "Relevare",
-    image: "/projects/relevare.png",
-    desc: "A clinic and spa management system for a skincare boutique salon. Staff use it for client intake, appointments, and the day's schedule.",
-    features: [
-      "Client profiles with treatment history and skin records",
-      "Appointment booking and calendar",
-      "Staff dashboard with the daily schedule",
-      "Service and package management",
-      "Sign-in and real-time updates through Supabase",
-    ],
-    tech: "React, Next.js, Supabase",
-    liveUrl: "https://skinclinic.vercel.app/login",
-    githubUrl: "https://github.com/MARKADUCAL/relevare",
-  },
-  {
     title: "AI Ticket-to-PR",
     image: "/projects/ai-ticket-to-pr.png",
     desc: "Turns a ticket into Git workflow output. Upload a screenshot of a Jira, Linear, or GitHub ticket, or type or speak it, and it writes the branch name, commit messages, and PR description.",
@@ -49,12 +19,6 @@ const projects = [
     image: "/projects/docuchat-ai.png",
     desc: "A document intelligence chatbot: a web app for asking questions about your documents.",
     liveUrl: "https://ai-document-chatbot-brown.vercel.app/",
-  },
-  {
-    title: "DevOS",
-    image: "/projects/devos.png",
-    desc: "A developer productivity dashboard with a sign-in screen.",
-    liveUrl: "https://devos-five.vercel.app/",
   },
 ];
 

@@ -1,5 +1,5 @@
 import "./Hero.css";
-import { EMAIL, GITHUB, LINKEDIN } from "../links";
+import { EMAIL, GITHUB, GITHUB2, LINKEDIN } from "../links";
 import profileImage from "../assets/photo-removebg-preview.png";
 
 const stack = [
@@ -25,8 +25,8 @@ export default function Hero() {
 
           <p className="hero-lead bubble">
             Web developer at ZIAPLEX Inc. and a BSIT graduate of Gordon College.
-            So far I've shipped an online store for LeydiBoss and a clinic
-            system for a skincare salon.
+            So far I've built an AI ticket-to-PR generator and a document
+            chatbot.
           </p>
 
           <div className="hero-actions">
@@ -40,6 +40,13 @@ export default function Hero() {
               rel="noopener noreferrer"
             >
               GitHub
+            </a>
+            <a
+              href={GITHUB2}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub (FREDEL03)
             </a>
             <a
               href={LINKEDIN}
