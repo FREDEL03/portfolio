@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./Contact.css";
 
-import { EMAIL, GITHUB, GITHUB2, LINKEDIN } from "../links";
+import { EMAIL, GITHUB, LINKEDIN } from "../links";
 
 export default function Contact() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
@@ -68,13 +68,6 @@ export default function Contact() {
             rel="noopener noreferrer"
           >
             GitHub
-          </a>
-          <a
-            href={GITHUB2}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub (FREDEL03)
           </a>
           <a
             href={LINKEDIN}

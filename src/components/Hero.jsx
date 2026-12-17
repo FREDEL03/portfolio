@@ -1,5 +1,5 @@
 import "./Hero.css";
-import { EMAIL, GITHUB, GITHUB2, LINKEDIN } from "../links";
+import { EMAIL, GITHUB, LINKEDIN } from "../links";
 import profileImage from "../assets/photo-removebg-preview.png";
 
 const stack = [
@@ -40,13 +40,6 @@ export default function Hero() {
               rel="noopener noreferrer"
             >
               GitHub
-            </a>
-            <a
-              href={GITHUB2}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub (FREDEL03)
             </a>
             <a
               href={LINKEDIN}
